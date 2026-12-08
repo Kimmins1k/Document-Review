@@ -1,0 +1,12 @@
+{
+  "name": "document-review",
+  "description": "문서 평가·수정 스킬",
+  "owner": { "name": "Kimmins1k" },
+  "plugins": [
+    {
+      "name": "jasoseo-review",
+      "source": "./",
+      "description": "자기소개서를 평가하고 본인 경험을 지키며 수정하는 스킬"
+    }
+  ]
+}
