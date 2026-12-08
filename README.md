@@ -17,7 +17,9 @@ Claude Code에서:
 
 "자소서 봐줘"라고 하거나 슬래시 명령을 씁니다. 플러그인 설치는 `/jasoseo-review:jasoseo-review`, 폴더 복사 설치는 `/jasoseo-review`입니다.
 
-자소서, 문항, 글자 수 제한, 지원 회사, 직무를 알려 주세요. 채용공고가 있으면 함께 붙여 넣으세요.
+**PDF, DOCX, HWP, HWPX 파일을 올리거나 경로를 알려 주면 됩니다.** 글을 붙여 넣어도 됩니다. 회사, 직무, 문항, 글자 수 제한은 파일에서 먼저 찾고 빠진 것만 묻습니다.
+
+HWP, HWPX, DOCX를 읽으려면 Node.js가 필요합니다. 처음 한 번 [kordoc](https://github.com/chrisryugj/kordoc)(MIT)을 npm에서 내려받으며, 실행 전에 동의를 묻습니다. Node.js가 없으면 PDF로 저장해서 올리세요.
 
 진행 순서: 기업 분석(3C, SWOT) → 평가 → 질문 → 수정안 → 선택 반영 → 제출 전 점검 → 경험 노트 저장
 
